@@ -1,0 +1,13 @@
+# reference material (APK, official plugin repo, OpenManager source) — not part of the plugin repo
+_reference/
+
+# local scratch
+ui.xml
+ui_download.xml
+.tmp/
+*.pyc
+__pycache__/
+
+# build toolchain (NDK / mbedTLS) and intermediate binaries
+_toolchain/
+dist/android/bin/
